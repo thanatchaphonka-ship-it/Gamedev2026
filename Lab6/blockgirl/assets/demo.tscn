@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://4tqjqhdxh7ou"]
+
+[ext_resource type="Script" uid="uid://btapa1q4l3e3" path="res://assets/demo.gd" id="1_amuei"]
+[ext_resource type="PackedScene" uid="uid://d2h35uuveandp" path="res://assets/Tree.glb" id="2_457xp"]
+[ext_resource type="PackedScene" uid="uid://cqyeih0dgcrtr" path="res://assets/blockgirl.tscn" id="2_amuei"]
+[ext_resource type="PackedScene" uid="uid://bepnw7v7d8vap" path="res://assets/Grass Platform.glb" id="3_xfgwy"]
+
+[node name="Node3D" type="Node3D" unique_id=1332747639]
+script = ExtResource("1_amuei")
+
+[node name="Tree" parent="." unique_id=962423016 instance=ExtResource("2_457xp")]
+transform = Transform3D(40, 0, 0, 0, 40, 0, 0, 0, 40, -8.327147, 0.5696602, -12.330843)
+
+[node name="Tree2" parent="." unique_id=1320761504 instance=ExtResource("2_457xp")]
+transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, 2.191082, 0.5696602, -12.330843)
+
+[node name="Grass Platform" parent="." unique_id=1158171733 instance=ExtResource("3_xfgwy")]
+transform = Transform3D(60, 0, 0, 0, 60, 0, 0, 0, 60, 0, -13.067401, -5.9839764)
+
+[node name="blockgirl" parent="." unique_id=758111134 instance=ExtResource("2_amuei")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.2684145, 0, 0)
+
+[node name="blockgirl2" parent="." unique_id=919016700 instance=ExtResource("2_amuei")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.226123, 0, 0)
+
+[node name="blockgirl3" parent="." unique_id=2086792524 instance=ExtResource("2_amuei")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0343366, 0, 0)
+
+[node name="blockgirl4" parent="." unique_id=1880604655 instance=ExtResource("2_amuei")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.499444, 0, 0)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=2018021552]
+transform = Transform3D(0.99890137, -0.024399873, -0.04000905, 0.038652845, 0.9117009, 0.4090324, 0.026495952, -0.4101295, 0.9116424, -0.5589218, 14.580696, 20.529823)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=926579261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10.936153, 0)
